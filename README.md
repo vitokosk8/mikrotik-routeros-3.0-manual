@@ -34,4 +34,4 @@ Translations of this README are available in Spanish, Portuguese, Indonesian and
 
 ## License
 
-The manual remains under MikroTik's copyright. [Add the license you want for the repository's own content, e.g. MIT, or remove this section.]
+The license and copyright of the RouterOS v3.0 Reference Manual belong to MikroTik. This repository does not grant any rights over the document beyond what MikroTik allows; it is shared for personal, non-commercial archival purposes only.

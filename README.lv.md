@@ -34,4 +34,4 @@ git clone https://github.com/vitokosk8/mikrotik-routeros-3.0-manual.git
 
 ## Licence
 
-Rokasgrāmata joprojām ir MikroTik autortiesību aizsargāta. [Norādiet šeit vēlamo licenci repozitorija pašu saturam, piemēram, MIT, vai noņemiet šo sadaļu.]
+RouterOS v3.0 atsauces rokasgrāmatas licence un autortiesības pieder MikroTik. Šis repozitorijs nepiešķir nekādas tiesības uz dokumentu, kas nav atļautas MikroTik; tas kopīgots tikai personiskiem, nekomerciāliem arhīva nolūkiem.
