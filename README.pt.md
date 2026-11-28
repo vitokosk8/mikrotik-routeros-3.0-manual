@@ -24,7 +24,7 @@ O RouterOS é o sistema operacional que roda nos roteadores MikroTik. Este repos
 
 ## Uso
 
-Baixe o PDF na pasta [`docs/en/`](docs/en/) ou clone o repositório:
+Baixe o PDF na pasta [`docs/`](docs/) ou clone o repositório:
 
 ```bash
 git clone https://github.com/vitokosk8/mikrotik-routeros-3.0-manual.git
