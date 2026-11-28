@@ -24,7 +24,7 @@ RouterOS ir operētājsistēma, kas darbojas MikroTik maršrutētājos. Šis rep
 
 ## Lietošana
 
-Lejupielādējiet PDF no mapes [`docs/en/`](docs/en/) vai klonējiet repozitoriju:
+Lejupielādējiet PDF no mapes [`docs/`](docs/) vai klonējiet repozitoriju:
 
 ```bash
 git clone https://github.com/vitokosk8/mikrotik-routeros-3.0-manual.git
