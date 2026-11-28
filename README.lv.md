@@ -8,7 +8,7 @@ MikroTik RouterOS v3.0 atsauces rokasgrāmatas PDF arhīvs, saglabāts nostalģi
 
 | Ceļš | Valoda | Apraksts |
 |------|--------|----------|
-| [`docs/en/routeros-3.0-reference-manual.pdf`](docs/en/routeros-3.0-reference-manual.pdf) | Angļu | RouterOS v3.0 atsauces rokasgrāmata |
+| [`docs/routeros-3.0-reference-manual.pdf`](docs/routeros-3.0-reference-manual.pdf) | Angļu | RouterOS v3.0 atsauces rokasgrāmata |
 
 Rokasgrāmata aptver tādas tēmas kā konfigurācijas pārvaldība un dublēšana, FTP serveris, piekļuve MAC līmenī (Telnet un Winbox), sērijas konsole, programmatūras pakotņu pārvaldība, SSH, Telnet, kā arī IP adreses un ARP.
 
