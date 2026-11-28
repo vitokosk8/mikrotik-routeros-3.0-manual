@@ -8,7 +8,7 @@ Arquivo em PDF do manual de referência do MikroTik RouterOS v3.0, mantido por n
 
 | Caminho | Idioma | Descrição |
 |---------|--------|-----------|
-| [`docs/en/routeros-3.0-reference-manual.pdf`](docs/en/routeros-3.0-reference-manual.pdf) | Inglês | Manual de referência do RouterOS v3.0 |
+| [`docs/routeros-3.0-reference-manual.pdf`](docs/routeros-3.0-reference-manual.pdf) | Inglês | Manual de referência do RouterOS v3.0 |
 
 O manual aborda temas como gerenciamento de configuração e backups, servidor FTP, acesso em nível MAC (Telnet e Winbox), console serial, gerenciamento de pacotes de software, SSH, Telnet, além de endereços IP e ARP.
 
