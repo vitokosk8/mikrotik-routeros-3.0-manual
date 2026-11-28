@@ -24,7 +24,7 @@ RouterOS adalah sistem operasi yang berjalan di router MikroTik. Repositori ini 
 
 ## Penggunaan
 
-Unduh PDF dari folder [`docs/en/`](docs/en/), atau clone repositori:
+Unduh PDF dari folder [`docs/`](docs/), atau clone repositori:
 
 ```bash
 git clone https://github.com/vitokosk8/mikrotik-routeros-3.0-manual.git
